@@ -48,11 +48,11 @@ class GoldLayerApp:
 
         ttk.Label(frame, text="输入图片").grid(row=0, column=0, sticky="w", padx=(0, 8), pady=5)
         ttk.Entry(frame, textvariable=self.src_var).grid(row=0, column=1, sticky="ew", pady=5)
-        ttk.Button(frame, text="Browse…", command=self._browse_src).grid(row=0, column=2, padx=(8, 0), pady=5)
+        ttk.Button(frame, text="浏览...", command=self._browse_src).grid(row=0, column=2, padx=(8, 0), pady=5)
 
         ttk.Label(frame, text="输出目录").grid(row=1, column=0, sticky="w", padx=(0, 8), pady=5)
         ttk.Entry(frame, textvariable=self.output_dir_var).grid(row=1, column=1, sticky="ew", pady=5)
-        ttk.Button(frame, text="Browse…", command=self._browse_output_dir).grid(row=1, column=2, padx=(8, 0), pady=5)
+        ttk.Button(frame, text="浏览...", command=self._browse_output_dir).grid(row=1, column=2, padx=(8, 0), pady=5)
 
         options = ttk.Frame(frame)
         options.grid(row=2, column=0, columnspan=3, sticky="w", pady=(8, 10))
@@ -61,10 +61,10 @@ class GoldLayerApp:
             row=0, column=1, padx=(6, 18), sticky="w"
         )
         ttk.Label(options, text="模式").grid(row=0, column=2, sticky="w")
-        ttk.Radiobutton(options, text="all", value="all", variable=self.mode_var).grid(
+        ttk.Radiobutton(options, text="全部", value="all", variable=self.mode_var).grid(
             row=0, column=3, padx=(6, 2)
         )
-        ttk.Radiobutton(options, text="bright", value="bright", variable=self.mode_var).grid(
+        ttk.Radiobutton(options, text="仅提取沉金", value="bright", variable=self.mode_var).grid(
             row=0, column=4, padx=(2, 18)
         )
         ttk.Checkbutton(options, text="吸纳抗锯齿边缘", variable=self.aa_var).grid(
